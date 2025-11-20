@@ -1,0 +1,61 @@
+.reservation {
+  padding: 80px 40px;
+  background: #fff7f0;
+}
+
+.reservation h2 {
+  text-align: center;
+  font-size: 38px;
+  font-weight: 800;
+  margin-bottom: 40px;
+  color: #b30000;
+}
+
+.reserve-form {
+  max-width: 520px;
+  margin: auto;
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 6px 22px rgba(0,0,0,0.15);
+}
+
+.reserve-form input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 18px;
+  border-radius: 10px;
+  border: 1.5px solid #ccc;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.reserve-form input:focus {
+  border-color: #ff4d4d;
+  box-shadow: 0 0 8px rgba(255, 80, 80, 0.3);
+}
+
+.reserve-form button {
+  width: 100%;
+  padding: 14px;
+  background: #ff4d4d;
+  border: none;
+  color: white;
+  font-size: 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.reserve-form button:hover {
+  background: #ff6666;
+  box-shadow: 0 6px 18px rgba(255, 80, 80, 0.4);
+}
+
+.success {
+  text-align: center;
+  margin-top: 15px;
+  color: green;
+  font-weight: 700;
+  font-size: 17px;
+}

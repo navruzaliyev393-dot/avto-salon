@@ -1,0 +1,13 @@
+.footer {
+  background: #1a1a1a;
+  color: #ddd;
+  text-align: center;
+  padding: 25px;
+  margin-top: 60px;
+  font-size: 18px;
+}
+
+.footer:hover {
+  background: #000;
+  transition: 0.4s;
+}
